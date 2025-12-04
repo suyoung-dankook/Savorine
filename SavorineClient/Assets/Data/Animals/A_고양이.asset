@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5da906888625cb649b7c0f2351f4451e, type: 3}
+  m_Name: "A_\uACE0\uC591\uC774"
+  m_EditorClassIdentifier: Assembly-CSharp::AnimalData
+  id: "A_\uACE0\uC591\uC774"
+  displayName: "\uACE0\uC591\uC774"
+  sprite: {fileID: -4961060637146751470, guid: 2d3dfbc571c8abc4681c0cd23398c56f, type: 3}
+  description: "\uBD80\uB4DC\uB7EC\uC6B4 \uBC1C\uC18C\uB9AC\uC640 \uD568\uAED8 \uC870\uC6A9\uD788
+    \uB2E4\uAC00\uC640 \uC694\uB9AC \uB0C4\uC0C8\uB97C \uB9E1\uB294 \uACE0\uC591\uC774.
+    \uD587\uBE5B \uB4DC\uB294 \uCC3D\uAC00\uB97C \uAC00\uC7A5 \uC88B\uC544\uD55C\uB2E4."
+  rarity: 1

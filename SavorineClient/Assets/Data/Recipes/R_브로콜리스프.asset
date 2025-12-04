@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c58d2317264dfb4bb2a052364ea2d15, type: 3}
+  m_Name: "R_\uBE0C\uB85C\uCF5C\uB9AC\uC2A4\uD504"
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeData
+  id: "R_\uBE0C\uB85C\uCF5C\uB9AC\uC2A4\uD504"
+  displayName: "\uBE0C\uB85C\uCF5C\uB9AC\uC2A4\uD504"
+  icon: {fileID: -2192770113648133339, guid: 78f33854ba6761d43a83eaeb98f20102, type: 3}
+  requiredIngredients:
+  - ingredient: {fileID: 11400000, guid: 3292a2eea26a30a498f98ddd66194d52, type: 2}
+    amount: 1
+  - ingredient: {fileID: 11400000, guid: 05baaee147739694eac26fa17f88b958, type: 2}
+    amount: 1
+  - ingredient: {fileID: 11400000, guid: 0812d66131f98e94196e7362eb39d85b, type: 2}
+    amount: 1
+  rarity: 2

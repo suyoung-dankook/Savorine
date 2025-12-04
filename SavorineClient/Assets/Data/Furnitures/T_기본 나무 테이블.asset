@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d3f54717f5b1ae4188274b6b376c491, type: 3}
+  m_Name: "T_\uAE30\uBCF8 \uB098\uBB34 \uD14C\uC774\uBE14"
+  m_EditorClassIdentifier: Assembly-CSharp::FurnitureData
+  id: "T_\uAE30\uBCF8 \uB098\uBB34 \uD14C\uC774\uBE14"
+  displayName: "\uAE30\uBCF8 \uB098\uBB34 \uD14C\uC774\uBE14"
+  type: 2
+  sprite: {fileID: -8411687050459819311, guid: 855786ca2b613d342a55721664353d14, type: 3}
+  rarity: 1
+  price: 120
